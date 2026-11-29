@@ -84,6 +84,12 @@ Production environment, experiment `Product CTA Copy` (id 1011), 4,000 simulated
 | risk_free_cta | 779 | 145 | 18.6% | +7% (-15% to +30%) | 74% |
 | instant_order_cta | 842 | 142 | 16.9% | -3% (-24% to +18%) | 40% |
 
+Flagsmith's own results page for this experiment:
+
+![Winner banner and the 20% split](hackathon/screenshots/1-winner-and-split.jpg)
+![Headline numbers and lift vs control](hackathon/screenshots/2-results-and-lift.jpg)
+![Results table and conversions over time](hackathon/screenshots/3-table-and-chart.jpg)
+
 **Secondary: `checkout_completed`:** `secure_bag_cta` +103% (+28% to +177%), >99% chance to win; `escrow_protected_cta` +64% (+2% to +125%), 98%.
 
 23 further exposures carried no variant label. They are from tester traffic before the variations were labelled, so Flagsmith reports them under an empty name and we exclude them.
