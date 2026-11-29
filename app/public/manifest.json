@@ -1,0 +1,10 @@
+{
+  "short_name": "MARKETPLAZA",
+  "name": "MARKETPLAZA - Africa's Digital Street Economy",
+  "description": "Africa's Digital Street Economy platform, connecting local street markets with buyers, sellers, and resellers.",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B00",
+  "display": "standalone",
+  "orientation": "portrait"
+}

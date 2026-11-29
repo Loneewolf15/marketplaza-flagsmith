@@ -1,0 +1,103 @@
+export type BankCategory = 'Commercial Bank' | 'Fintech & Digital' | 'PSB' | 'Mobile Money';
+
+export interface NigerianBank {
+  id: string;
+  name: string;
+  code: string;
+  category: BankCategory;
+  popular?: boolean;
+}
+
+export const NIGERIAN_BANKS: NigerianBank[] = [
+  // Commercial Banks
+  { id: 'access', name: 'Access Bank', code: '044', category: 'Commercial Bank', popular: true },
+  { id: 'access-diamond', name: 'Access Bank (Diamond)', code: '063', category: 'Commercial Bank' },
+  { id: 'citibank', name: 'Citibank Nigeria', code: '023', category: 'Commercial Bank' },
+  { id: 'ecobank', name: 'Ecobank Nigeria', code: '050', category: 'Commercial Bank', popular: true },
+  { id: 'fidelity', name: 'Fidelity Bank', code: '070', category: 'Commercial Bank', popular: true },
+  { id: 'firstbank', name: 'First Bank of Nigeria', code: '011', category: 'Commercial Bank', popular: true },
+  { id: 'fcmb', name: 'First City Monument Bank (FCMB)', code: '214', category: 'Commercial Bank', popular: true },
+  { id: 'globus', name: 'Globus Bank', code: '00103', category: 'Commercial Bank' },
+  { id: 'gtbank', name: 'Guaranty Trust Bank (GTBank)', code: '058', category: 'Commercial Bank', popular: true },
+  { id: 'heritage', name: 'Heritage Bank', code: '030', category: 'Commercial Bank' },
+  { id: 'jaiz', name: 'Jaiz Bank', code: '301', category: 'Commercial Bank' },
+  { id: 'keystone', name: 'Keystone Bank', code: '082', category: 'Commercial Bank' },
+  { id: 'lotus', name: 'Lotus Bank', code: '303', category: 'Commercial Bank' },
+  { id: 'nova', name: 'Nova Commercial Bank', code: '561', category: 'Commercial Bank' },
+  { id: 'optimus', name: 'Optimus Bank', code: '107', category: 'Commercial Bank' },
+  { id: 'parallex', name: 'Parallex Bank', code: '526', category: 'Commercial Bank' },
+  { id: 'polaris', name: 'Polaris Bank', code: '076', category: 'Commercial Bank', popular: true },
+  { id: 'premium-trust', name: 'Premium Trust Bank', code: '105', category: 'Commercial Bank' },
+  { id: 'providus', name: 'Providus Bank', code: '101', category: 'Commercial Bank', popular: true },
+  { id: 'signature', name: 'Signature Bank', code: '106', category: 'Commercial Bank' },
+  { id: 'stanbic', name: 'Stanbic IBTC Bank', code: '221', category: 'Commercial Bank', popular: true },
+  { id: 'standard-chartered', name: 'Standard Chartered Bank', code: '068', category: 'Commercial Bank' },
+  { id: 'sterling', name: 'Sterling Bank', code: '232', category: 'Commercial Bank', popular: true },
+  { id: 'suntrust', name: 'SunTrust Bank', code: '100', category: 'Commercial Bank' },
+  { id: 'taj', name: 'TAJ Bank', code: '302', category: 'Commercial Bank' },
+  { id: 'titan-trust', name: 'Titan Trust Bank', code: '102', category: 'Commercial Bank' },
+  { id: 'union', name: 'Union Bank of Nigeria', code: '032', category: 'Commercial Bank', popular: true },
+  { id: 'uba', name: 'United Bank for Africa (UBA)', code: '033', category: 'Commercial Bank', popular: true },
+  { id: 'unity', name: 'Unity Bank', code: '215', category: 'Commercial Bank' },
+  { id: 'wema', name: 'Wema Bank (ALAT)', code: '035', category: 'Commercial Bank', popular: true },
+  { id: 'zenith', name: 'Zenith Bank', code: '057', category: 'Commercial Bank', popular: true },
+
+  // Fintech & Digital Banks (Microfinance & Digital Platforms)
+  { id: 'opay', name: 'OPay (PayCom)', code: '999992', category: 'Fintech & Digital', popular: true },
+  { id: 'palmpay', name: 'PalmPay', code: '999991', category: 'Fintech & Digital', popular: true },
+  { id: 'moniepoint', name: 'Moniepoint Microfinance Bank', code: '50515', category: 'Fintech & Digital', popular: true },
+  { id: 'kuda', name: 'Kuda Microfinance Bank', code: '50211', category: 'Fintech & Digital', popular: true },
+  { id: 'fairmoney', name: 'FairMoney Microfinance Bank', code: '51318', category: 'Fintech & Digital', popular: true },
+  { id: 'carbon', name: 'Carbon Microfinance Bank', code: '565', category: 'Fintech & Digital', popular: true },
+  { id: 'vfd', name: 'VFD Microfinance Bank (VBank)', code: '566', category: 'Fintech & Digital', popular: true },
+  { id: 'sparkle', name: 'Sparkle Microfinance Bank', code: '51310', category: 'Fintech & Digital' },
+  { id: 'raven', name: 'Raven Bank', code: '50821', category: 'Fintech & Digital' },
+  { id: 'dot', name: 'Dot Microfinance Bank', code: '50160', category: 'Fintech & Digital' },
+  { id: 'mintyn', name: 'Mintyn Digital Bank', code: '50304', category: 'Fintech & Digital' },
+  { id: 'gomoney', name: 'Gomoney', code: '100022', category: 'Fintech & Digital' },
+  { id: 'rubies', name: 'Rubies Bank', code: '125', category: 'Fintech & Digital' },
+  { id: 'branch', name: 'Branch Microfinance Bank', code: '50645', category: 'Fintech & Digital' },
+  { id: 'eyowo', name: 'Eyowo', code: '50126', category: 'Fintech & Digital' },
+  { id: 'renmoney', name: 'Renmoney Microfinance Bank', code: '50767', category: 'Fintech & Digital' },
+  { id: 'pocketapp', name: 'PocketApp (Piggytech)', code: '51314', category: 'Fintech & Digital' },
+  { id: 'accion', name: 'Accion Microfinance Bank', code: '50014', category: 'Fintech & Digital' },
+  { id: 'lapo', name: 'LAPO Microfinance Bank', code: '50539', category: 'Fintech & Digital' },
+  { id: 'mutual-trust', name: 'Mutual Trust Microfinance Bank', code: '50608', category: 'Fintech & Digital' },
+  { id: 'peace', name: 'Peace Microfinance Bank', code: '50743', category: 'Fintech & Digital' },
+  { id: 'rex', name: 'Rex Microfinance Bank', code: '50785', category: 'Fintech & Digital' },
+  { id: 'alert', name: 'Alert Microfinance Bank', code: '50047', category: 'Fintech & Digital' },
+  { id: 'ab', name: 'AB Microfinance Bank', code: '50005', category: 'Fintech & Digital' },
+  { id: 'mainstreet', name: 'Mainstreet Microfinance Bank', code: '50563', category: 'Fintech & Digital' },
+  { id: 'boict', name: 'Boict Microfinance Bank', code: '50074', category: 'Fintech & Digital' },
+  { id: 'safehaven', name: 'Safe Haven Microfinance Bank', code: '50796', category: 'Fintech & Digital' },
+  { id: 'finca', name: 'Finca Microfinance Bank', code: '50315', category: 'Fintech & Digital' },
+  { id: 'hasal', name: 'Hasal Microfinance Bank', code: '50383', category: 'Fintech & Digital' },
+  { id: 'infinity', name: 'Infinity Microfinance Bank', code: '50457', category: 'Fintech & Digital' },
+  { id: 'amju', name: 'Amju Unique Microfinance Bank', code: '50058', category: 'Fintech & Digital' },
+  { id: 'solid-rock', name: 'Solid-Rock Microfinance Bank', code: '50800', category: 'Fintech & Digital' },
+  { id: 'personal-trust', name: 'Personal Trust Microfinance Bank', code: '50029', category: 'Fintech & Digital' },
+  { id: 'unaab', name: 'Unaab Microfinance Bank', code: '50851', category: 'Fintech & Digital' },
+  { id: 'letshego', name: 'Letshego Microfinance Bank', code: '50547', category: 'Fintech & Digital' },
+  { id: 'empire-trust', name: 'Empire Trust Microfinance Bank', code: '50285', category: 'Fintech & Digital' },
+  { id: 'bosak', name: 'Bosak Microfinance Bank', code: '50079', category: 'Fintech & Digital' },
+
+  // Payment Service Banks (PSB)
+  { id: 'momo-psb', name: 'MoMo Payment Service Bank (MTN)', code: '120003', category: 'PSB', popular: true },
+  { id: 'smartcash-psb', name: 'SmartCash Payment Service Bank (Airtel)', code: '120004', category: 'PSB', popular: true },
+  { id: '9psb', name: '9PSB (Payment Service Bank)', code: '120001', category: 'PSB', popular: true },
+  { id: 'hope-psb', name: 'Hope Payment Service Bank', code: '120002', category: 'PSB', popular: true },
+  { id: 'moneymaster-psb', name: 'MoneyMaster Payment Service Bank (Glo)', code: '120005', category: 'PSB', popular: true },
+
+  // Mobile Money Operators (MMO)
+  { id: 'paga', name: 'Paga Mobile Money', code: '100002', category: 'Mobile Money', popular: true },
+  { id: 'kongapay', name: 'KongaPay', code: '100025', category: 'Mobile Money' },
+  { id: 'nownow', name: 'NowNow Digital Systems', code: '100032', category: 'Mobile Money' },
+  { id: 'teasy', name: 'Teasy Mobile Money', code: '100010', category: 'Mobile Money' },
+  { id: 'payattitude', name: 'PayAttitude Online', code: '100008', category: 'Mobile Money' },
+  { id: 'cellulant', name: 'Cellulant Mobile Money', code: '100005', category: 'Mobile Money' },
+  { id: 'chamsmobile', name: 'ChamsMobile', code: '100015', category: 'Mobile Money' },
+  { id: 'stanbic-mmo', name: 'Stanbic Mobile Money', code: '100004', category: 'Mobile Money' },
+  { id: 'fets', name: 'FETS Mobile Money', code: '100001', category: 'Mobile Money' },
+  { id: 'eartholeum', name: 'Eartholeum (QikQik)', code: '100021', category: 'Mobile Money' },
+  { id: 'parkway', name: 'Parkway ReadyCash', code: '100003', category: 'Mobile Money' },
+];

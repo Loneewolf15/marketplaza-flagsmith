@@ -1,0 +1,81 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/v1/:path*", "destination": "https://xapi.marketplaza.ng/v1/:path*" },
+    { "source": "/webhooks/:path*", "destination": "https://xapi.marketplaza.ng/v1/webhooks/:path*" },
+    { "source": "/api/preview", "destination": "/api/preview.js" },
+    {
+      "source": "/product/:slug*",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|LinkedInBot|Applebot|Slackbot|Discordbot|meta-externalagent|Googlebot|bingbot).*"
+        }
+      ],
+      "destination": "/api/preview?slug=:slug*"
+    },
+    {
+      "source": "/products/:slug*",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|LinkedInBot|Applebot|Slackbot|Discordbot|meta-externalagent|Googlebot|bingbot).*"
+        }
+      ],
+      "destination": "/api/preview?slug=:slug*"
+    },
+    {
+      "source": "/p/:slug*",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|LinkedInBot|Applebot|Slackbot|Discordbot|meta-externalagent|Googlebot|bingbot).*"
+        }
+      ],
+      "destination": "/api/preview?slug=:slug*"
+    },
+    {
+      "source": "/r/:reseller/:slug*",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|WhatsApp|Twitterbot|TelegramBot|LinkedInBot|Applebot|Slackbot|Discordbot|meta-externalagent|Googlebot|bingbot).*"
+        }
+      ],
+      "destination": "/api/preview?slug=:slug*&reseller=:reseller"
+    },
+    { "source": "/uploads/:path*", "destination": "https://xapi.marketplaza.ng/uploads/:path*" },
+    { "source": "/upload/:path*", "destination": "https://xapi.marketplaza.ng/upload/:path*" },
+    { "source": "/assets/uploads/:path*", "destination": "https://xapi.marketplaza.ng/uploads/:path*" },
+    { "source": "/api/:path*", "destination": "https://xapi.marketplaza.ng/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/uploads/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

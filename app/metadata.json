@@ -1,0 +1,8 @@
+{
+  "name": "MARKETPLAZA PROTOTYPE ",
+  "description": "MARKETPLAZA, a Commerce infrastructure platform building to bring the physical Markets, trades and businesses online to power earning for everyday people.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
